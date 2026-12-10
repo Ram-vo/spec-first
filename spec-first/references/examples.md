@@ -1,6 +1,6 @@
 # Spec Examples
 
-Annotated examples showing how to transform common input types into spec documents.
+Annotated examples showing how to handle common input types. Default to the smallest tier that removes the ambiguity: no spec (mini-plan in chat) → Micro → Standard. Full only when the user asks.
 
 ---
 
@@ -22,7 +22,7 @@ This is a well-understood feature — don't ask unnecessary questions. Write the
 
 ---
 
-## Example 2: User Story → Standard Spec
+## Example 2: User Story → Micro Spec
 
 **Input from user:**
 > "As a store manager, I want to see a daily sales summary so that I can track performance without running manual reports."
@@ -36,11 +36,11 @@ This is a well-understood feature — don't ask unnecessary questions. Write the
 **Clarify before writing:** Ask only what blocks the spec:
 > "Should this be a page they visit, or an automated daily email? And what metrics matter most — total revenue, order count, both?"
 
-Once answered, write a **Standard** spec covering the dashboard/report view.
+Once answered, write a **Micro** spec covering the dashboard/report view. Go to **Standard** only if it turns into a new subsystem (e.g. a reporting pipeline with its own storage and scheduler).
 
 ---
 
-## Example 3: Jira Ticket → Standard Spec
+## Example 3: Jira Ticket → Micro Spec
 
 **Input from user (pasted Jira ticket):**
 ```
@@ -66,7 +66,7 @@ Labels: orders, export, sales-team
 
 **Flag as open question:** Should the export respect the current filter state, or always export all orders?
 
-Write a **Standard** spec.
+Write a **Micro** spec. The open question is the real ambiguity; without it, a mini-plan in chat would be enough.
 
 ---
 
@@ -95,7 +95,7 @@ Scenario: No regression in existing behavior
 - Then all tests pass with no modifications required
 ```
 
-Use **Micro** or **Standard** tier depending on scope.
+If the target state is clear, a mini-plan in chat is enough. Otherwise write a **Micro** spec. Use **Standard** only if the refactor reshapes a whole subsystem or changes security behavior beyond what 20 lines can cover.
 
 ---
 

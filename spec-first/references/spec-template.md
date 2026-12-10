@@ -1,6 +1,8 @@
 # Spec Document Template
 
-Use this template to write spec documents. Remove sections that don't apply (with a note explaining why). Never leave a section blank without a reason.
+Use this template for **Standard** and **Full** specs only. Micro specs (the default) use the ≤ 20-line format in `SKILL.md` §3.
+
+Remove sections that don't apply (with a one-line note explaining why). Never leave a section blank without a reason. Prefer bullets to prose.
 
 ---
 
@@ -11,7 +13,7 @@ Use this template to write spec documents. Remove sections that don't apply (wit
 > **Author:** [name]  
 > **Created:** [YYYY-MM-DD]  
 > **Last updated:** [YYYY-MM-DD]  
-> **Tier:** Micro | Standard | Full  
+> **Tier:** Standard | Full  
 
 ---
 
@@ -141,7 +143,7 @@ One scenario per distinct behavior. Cover happy path, error path, and key edge c
 
 ## 10. Technical Design
 
-> ⚠️ For **Micro** tier specs, this section is optional. For **Standard** and **Full**, it is required.
+> Required for **Standard** and **Full**.
 
 ### 10.1 Architecture Overview
 
@@ -280,7 +282,7 @@ List every decision made without explicit confirmation from stakeholders.
 
 ---
 
-## 16. Open Questions
+## 18. Open Questions
 
 List anything that must be decided before implementation can start.
 
@@ -292,7 +294,7 @@ List anything that must be decided before implementation can start.
 
 ---
 
-## 17. References
+## 19. References
 
 - Related ticket: [JIRA-123]
 - Design mockup: [Figma link]
@@ -304,24 +306,26 @@ List anything that must be decided before implementation can start.
 
 ## Section Usage by Tier
 
-| Section | Micro | Standard | Full |
-|---------|-------|----------|------|
-| 1. Summary | ✅ | ✅ | ✅ |
-| 2. Context | Optional | ✅ | ✅ |
-| 3. Goals | ✅ | ✅ | ✅ |
-| 4. Out of Scope | ✅ | ✅ | ✅ |
-| 5. User Roles | Optional | ✅ | ✅ |
-| 6. User Flows | Optional | ✅ | ✅ |
-| 7. Functional Requirements | ✅ | ✅ | ✅ |
-| 8. Acceptance Criteria (BDD) | ✅ | ✅ | ✅ |
-| 9. Non-Functional Requirements | Optional | ✅ | ✅ |
-| 10. Technical Design | ❌ | ✅ | ✅ |
-| 11. Edge Cases | ✅ | ✅ | ✅ |
-| 12. Dependencies | Optional | ✅ | ✅ |
-| 13. Testing Strategy | Optional | ✅ | ✅ |
-| 14. Rollout Plan | ❌ | Optional | ✅ |
-| 15. Boundaries | ✅ | ✅ | ✅ |
-| 16. Dev Environment | ❌ | Optional | ✅ |
-| 17. Assumptions | ✅ | ✅ | ✅ |
-| 18. Open Questions | Optional | ✅ | ✅ |
-| 19. References | Optional | Optional | ✅ |
+Micro specs don't use this template (see `SKILL.md` §3).
+
+| Section | Standard | Full |
+|---------|----------|------|
+| 1. Summary | ✅ | ✅ |
+| 2. Context | ✅ | ✅ |
+| 3. Goals | ✅ | ✅ |
+| 4. Out of Scope | ✅ | ✅ |
+| 5. User Roles | ✅ | ✅ |
+| 6. User Flows | ✅ | ✅ |
+| 7. Functional Requirements | ✅ | ✅ |
+| 8. Acceptance Criteria (BDD) | ✅ | ✅ |
+| 9. Non-Functional Requirements | ✅ | ✅ |
+| 10. Technical Design | ✅ | ✅ |
+| 11. Edge Cases | ✅ | ✅ |
+| 12. Dependencies | ✅ | ✅ |
+| 13. Testing Strategy | ✅ | ✅ |
+| 14. Rollout Plan | Optional | ✅ |
+| 15. Boundaries | ✅ | ✅ |
+| 16. Dev Environment | Optional | ✅ |
+| 17. Assumptions | ✅ | ✅ |
+| 18. Open Questions | ✅ | ✅ |
+| 19. References | Optional | ✅ |
